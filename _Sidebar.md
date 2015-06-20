@@ -1,1 +1,0 @@
-[Testlink](www.google.at)
